@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+      "target": "ES6",                           // JavaScript version output
+      "lib": ["DOM", "DOM.Iterable", "ESNext"], // Standard libraries
+      "allowJs": true,                           // Allow importing JS files
+      "skipLibCheck": true,                      // Skip type checking of node_modules
+      "esModuleInterop": true,                   // For import/export compatibility
+      "allowSyntheticDefaultImports": true,      // Default imports for non-TS modules
+      "strict": true,                            // Enable all strict type checks
+      "forceConsistentCasingInFileNames": true,
+      "module": "ESNext",                        // Module system
+      "moduleResolution": "Node",                // Resolving modules like Node.js
+      "resolveJsonModule": true,                 // Import JSON files
+      "isolatedModules": true,                   // Ensure each file is a module
+      "noEmit": true,                            // Don’t emit output, used with React-scripts
+      "jsx": "react-jsx"                         // JSX transform for React 17+
+    },
+    "include": ["src"],                          // Files to include
+    "exclude": ["node_modules"]                  // Files to exclude
+  }
+  
